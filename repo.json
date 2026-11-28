@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-story",
+  "kind": "story",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-story/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-story/",
+  "status": "ready"
+}
