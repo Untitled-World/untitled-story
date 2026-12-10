@@ -3,7 +3,7 @@
   "name": "untitled-story",
   "kind": "story",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T07:48:57.105175+00:00",
+  "updatedAt": "2026-12-09T23:44:47.216138+09:00",
   "bundleCount": 39,
   "fileCount": 166,
   "totalBytes": 53816664,
@@ -129,20 +129,22 @@
       "height": 440
     },
     {
-      "path": "category_select/btn_story_side.png",
+      "path": "category_select/btn_story_side-2.png",
       "bundleName": "story/category_select",
       "sha256": "f43f827f570664825f2714f8a66380803fea10d59b8da6eefe842c8ea0320c67",
       "size": 243282,
       "width": 1296,
-      "height": 296
+      "height": 296,
+      "sourceName": "btn_story_side"
     },
     {
-      "path": "category_select/btn_story_side-2.png",
+      "path": "category_select/btn_story_side.png",
       "bundleName": "story/category_select",
       "sha256": "6be8fa0024dbfc7cf77c2941f6b607c6f0073f37bb81c884c774fde4d2e23395",
       "size": 243278,
       "width": 1296,
-      "height": 296
+      "height": 296,
+      "sourceName": "btn_story_side-2"
     },
     {
       "path": "category_select/btn_story_main_event-2.png",
